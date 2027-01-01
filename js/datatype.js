@@ -1,0 +1,10 @@
+let name = "kiran";
+let age = 20;
+let isbool = true;
+let marks;
+let result = null;
+console.log(typeof name);
+console.log(typeof age);
+console.log(typeof isbool);
+console.log(typeof marks);
+console.log(typeof result);
